@@ -1,17 +1,4 @@
-
 {% extends "layout.html" %}
-    {% block main_content %}
-    <div>
-          <table border=1>
-               <tr> 
-                    <td>Email</td>
-                    <td>{{email}}</td>
-               </tr>
-               <tr>
-                    <td>Password</td>
-                    <td>{{password}}</td>
-               </tr>
-          </table>
-    </div>
-
-	  {%endblock%}
+{% block main_content %}
+<div><p>Registration submitted for {{ email }}.</p></div>
+{% endblock %}
