@@ -33,7 +33,8 @@ class SecurityTests(unittest.TestCase):
 
     def test_new_passwords_are_hashed(self):
         conn = MagicMock()
-        with patch.object(self.module.mysql, "connection", conn):
+        with patch.object(self.module, "mysql") as fake_mysql:
+            fake_mysql.connection = conn
             self.module.create_user(" EXAMPLE@EXAMPLE.COM ", "a-long-test-password")
         arguments = conn.cursor.return_value.execute.call_args.args[1]
         self.assertEqual(arguments[0], "example@example.com")
