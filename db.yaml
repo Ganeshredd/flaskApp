@@ -1,4 +1,3 @@
-mysql_host:  'localhost'
-mysql_user: 'root'
-mysql_password: 'root'
-mysql_db: 'flaskApp'
+# Deprecated configuration file. No credentials belong here.
+# Configure MYSQL_HOST, MYSQL_USER, MYSQL_PASSWORD, MYSQL_DB
+# via environment variables or an external secret manager.

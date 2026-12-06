@@ -5,7 +5,7 @@
     <title> Profile</title>
 </head>
 <body>
-    <form action="/new/logout">
+    <form action="{{ url_for('logout') }}" method="POST">
         <h1>Login Successful</h1>
         <label> Welcome to your Profile</label>
         <button type="submit" name="logout">LOGOUT</button>
